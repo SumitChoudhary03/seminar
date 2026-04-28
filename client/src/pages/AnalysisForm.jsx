@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { analyzeJob } from '../utils/api';
-import '../styles/form.css';
+import '../styles/form-page.css';
 
 export default function AnalysisForm({ navigate }) {
   const [formData, setFormData] = useState({

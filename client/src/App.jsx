@@ -7,7 +7,8 @@ import History from './pages/History';
 import Login from './pages/Login';
 import Signup from './pages/Signup';
 import './styles/global.css';
-import './styles/unified-design.css';
+import './styles/components.css';
+import './styles/animations.css';
 
 export const Link = ({ href, children, onClick }) => (
   <a href={href} onClick={onClick}>{children}</a>

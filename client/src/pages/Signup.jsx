@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { API } from '../utils/api';
-import '../styles/auth-fancy.css';
+import '../styles/auth.css';
 
 export default function Signup({ navigate, setAuth }) {
   const [formData, setFormData] = useState({

@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { API } from '../utils/api';
-import '../styles/auth-fancy.css';
+import '../styles/auth.css';
 
 export default function Login({ navigate, setAuth }) {
   const [email, setEmail] = useState('');

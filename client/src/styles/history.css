@@ -1,6 +1,6 @@
 .history-page {
   min-height: calc(100vh - 80px);
-  padding: 3rem 0;
+  padding: 2rem 2rem;
   background: linear-gradient(180deg, #ffffff 0%, #f8fafb 50%, #f0f2f5 100%);
   position: relative;
   animation: fadeIn 0.6s ease-out;

@@ -15,8 +15,17 @@ export const validateJobInput = [
 
   body('phoneNumber')
     .trim()
-    .matches(/^[\d\s\-\+\(\)]{7,15}$/)
-    .withMessage('Invalid phone number format'),
+    .custom(value => {
+      // Remove spaces and special formatting characters to count actual digits
+      const digitsOnly = value.replace(/\D/g, '');
+      if (digitsOnly.length < 7) {
+        throw new Error('Phone number must contain at least 7 digits');
+      }
+      if (!value.match(/^[\d\s\-\+\(\)]+$/)) {
+        throw new Error('Invalid phone number format');
+      }
+      return true;
+    }),
 
   body('companyName')
     .trim()

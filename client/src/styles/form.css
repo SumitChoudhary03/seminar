@@ -1,16 +1,18 @@
-.form-page {
+.form-page,
+.form-container {
   min-height: calc(100vh - 80px);
-  padding: 3rem 0;
+  padding: 3rem 2rem;
   background: linear-gradient(180deg, #ffffff 0%, #f8fafb 50%, #f0f2f5 100%);
   position: relative;
   animation: fadeIn 0.6s ease-out;
 }
 
-.form-wrapper {
+.form-wrapper,
+.form-box {
   background: white;
   padding: 3rem;
   border-radius: 1.5rem;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
   max-width: 700px;
   margin: 0 auto;
   border: 1px solid #e2e8f0;

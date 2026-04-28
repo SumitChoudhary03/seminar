@@ -26,9 +26,9 @@ const createUserWithData = async () => {
     } else {
       // Create new user (password will be hashed by model's pre-save hook)
       user = await User.create({
-        name: 'Tanisha Jaiswal',
-        email: 'tanisha7@gmail.com',
-        password: 'Tanisha@7',
+        name: 'Sumit Choudhary',
+        email: 'sumit7@gmail.com',
+        password: 'sumit@7',
         phone: '+91-9876543210',
         analysisCount: 0
       });
